@@ -1,0 +1,15 @@
+{
+  "name": "mcp-demo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "api-server",
+    "mcp-server",
+    "mcp-client"
+  ],
+  "scripts": {
+    "dev:api": "npm run -w @mcp-demo/api-server dev",
+    "dev:mcp": "npm run -w @mcp-demo/mcp-server dev",
+    "dev:client": "npm run -w @mcp-demo/mcp-client dev"
+  }
+}
